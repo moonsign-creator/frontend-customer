@@ -19,7 +19,7 @@ export default function Language() {
         <View style={{ width: 84, height: 84, borderRadius: 42, backgroundColor: colors.primary, alignItems: 'center', justifyContent: 'center' }}>
           <Ionicons name="moon" size={40} color={colors.gold} />
         </View>
-        <Text style={[s.h1, { marginTop: 16, fontSize: 28 }]}>NamyaAstro</Text>
+        <Text style={[s.h1, { marginTop: 16, fontSize: 28 }]}>Moon Sign Astro</Text>
         <Text style={s.sub}>Astrology & Tarot consultations</Text>
       </View>
       <Text style={s.h2}>{t('Choose your language')}</Text>

@@ -41,7 +41,7 @@ export default function Account() {
       <Card style={{ paddingVertical: 4 }}>
         <ListItem icon="log-out" tint={colors.danger} title={t('Log out')} onPress={() => { logout(); router.replace('/onboarding/language'); }} />
       </Card>
-      <Small style={{ textAlign: 'center' }}>NamyaAstro · v1.0.0 (front-end preview, mock data)</Small>
+      <Small style={{ textAlign: 'center' }}>Moon Sign Astro · v1.0.0 (front-end preview, mock data)</Small>
     </Screen>
   );
 }

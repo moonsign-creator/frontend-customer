@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "NamyaAstro",
-    "slug": "namya-astro",
+    "name": "Moon Sign Astro",
+    "slug": "moon-sign-astro",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.namyaastro.app"
+      "bundleIdentifier": "com.moonsignastro.app"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,7 +18,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.namyaastro.app"
+      "package": "com.moonsignastro.app"
     },
     "web": {
       "favicon": "./assets/favicon.png",
@@ -33,6 +33,6 @@
         }
       ]
     ],
-    "scheme": "namyaastro"
+    "scheme": "moonsignastro"
   }
 }
