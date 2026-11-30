@@ -298,7 +298,7 @@ export function dailyHoroscope(signIdx: number, date = new Date()) {
   return DAILY_LINES[(signIdx + date.getDate()) % DAILY_LINES.length];
 }
 export const WEEKLY_HOROSCOPE = {
-  source: 'Written by the NamyaAstro team',
+  source: 'Written by the Moon Sign Astro team',
   text: 'This week Jupiter strengthens your house of learning. Mid-week is good for career conversations and signing documents. Keep expenses in check over the weekend, and spend time with elders for their blessings.',
 };
 

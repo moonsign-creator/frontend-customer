@@ -1,4 +1,4 @@
-# NamyaAstro – customer mobile app (front end)
+# Moon Sign Astro – customer mobile app (front end)
 
 Cross-platform Android + iOS app built with **Expo (SDK 58) / React Native + Expo Router + TypeScript**.
 Built from *Use Case Document V2* (customer journey, UC-01 to UC-10). All backend data is mocked in `src/lib/`.

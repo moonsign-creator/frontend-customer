@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "NamyaAstro",
-    "slug": "namya-astro",
+    "name": "Moon Sign Astro",
+    "slug": "moon-sign-astro",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

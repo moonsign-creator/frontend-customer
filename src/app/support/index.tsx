@@ -18,7 +18,7 @@ export default function Support() {
           </Row>
           <Small>{tk.category} · {fmtDate(tk.createdAt)}</Small>
           <P style={{ marginTop: 6 }}>{tk.message}</P>
-          {tk.reply ? <Card style={{ backgroundColor: colors.primarySoft, borderColor: colors.primarySoft, marginTop: 8, marginBottom: 0 }}><Small>Reply from NamyaAstro</Small><P>{tk.reply}</P></Card> : null}
+          {tk.reply ? <Card style={{ backgroundColor: colors.primarySoft, borderColor: colors.primarySoft, marginTop: 8, marginBottom: 0 }}><Small>Reply from Moon Sign Astro</Small><P>{tk.reply}</P></Card> : null}
         </Card>
       )) : <Empty icon="help-buoy-outline" title="No queries yet" />}
     </Screen>
