@@ -15,6 +15,29 @@ Store builds: `npx eas-cli@latest build -p android` / `-p ios` (needs an Expo ac
 Tip: on the first screen, **"Explore with demo account"** loads a family with history, bookings, wallet and reports.
 The normal path (phone → OTP `123456` → profile) starts empty with ₹0 so you can see the recharge-before-booking rule.
 
+## Hosting
+
+### Web build on Cloudflare Pages (free)
+1. Sign in at <https://dash.cloudflare.com> (free account).
+2. Workers & Pages → Create → **Pages** → Connect to Git → pick `frontend-customer`.
+3. Framework preset: *None*. Build command: `npm run build:web`. Build output directory: `dist`.
+4. Save and deploy. You get `https://<project>.pages.dev`; every push to `main` redeploys.
+
+`public/_redirects` sends every path to `index.html`, so links like `/wallet` work after a refresh.
+To check locally: `npm run build:web && npx serve -s dist`.
+
+### Android / iOS builds with Expo EAS (free plan)
+```bash
+npx eas-cli@latest login            # free Expo account
+npx eas-cli@latest build:configure  # links the project (first time)
+npx eas-cli@latest build -p android --profile preview   # installable .apk to share for testing
+```
+`eas.json` has `preview` (internal .apk) and `production` (store build) profiles. iOS builds and
+App Store/Play Store publishing need an Apple Developer ($99/year) / Google Play ($25 once) account.
+
+Note: the app still uses the built-in demo data (`src/lib/data.ts`); connecting it to the hosted
+backend is a separate step.
+
 ## Screens → use cases
 | Screen | File | Use case |
 |---|---|---|
